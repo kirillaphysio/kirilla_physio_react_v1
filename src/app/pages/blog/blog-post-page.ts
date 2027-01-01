@@ -51,8 +51,8 @@ export class BlogPostPage {
       const p = this.post();
       if (p) {
         this.seo.apply({
-          title: `${p.title} – Kirilla Réka blog`,
-          description: p.lead,
+          title: `${p.seoTitle ?? p.title} – Kirilla Réka blog`,
+          description: p.seoDescription ?? p.lead,
           ogUrl: `${SITE_ORIGIN}/blog/${this.postId()}`,
           ogType: 'article',
         });

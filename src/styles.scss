@@ -58,6 +58,17 @@
 .kp-post-body h2:first-child {
   margin-top: 0;
 }
+.kp-post-body h3 {
+  font-size: var(--body-md-size);
+  line-height: var(--body-md-line);
+  font-weight: var(--weight-bold);
+  color: var(--text-strong);
+  margin: var(--space-5) 0 var(--space-2);
+}
+.kp-post-body a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
 .kp-post-body p {
   margin: 0 0 var(--space-4);
 }

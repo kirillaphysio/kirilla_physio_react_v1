@@ -17,13 +17,9 @@
     <kp-card surface="plain" padding="lg" radius="xl">
       <div class="kp-post-body" [innerHTML]="p.body"></div>
     </kp-card>
-    @if (p.videoId) {
+    @for (v of p.videos; track v.id) {
       <kp-card surface="plain" padding="none" radius="xl">
-        <kp-video-embed
-          class="article__video"
-          [videoId]="p.videoId"
-          [title]="p.videoTitle ?? p.title"
-        />
+        <kp-video-embed class="article__video" [videoId]="v.id" [title]="v.title" />
       </kp-card>
     }
   </section>
