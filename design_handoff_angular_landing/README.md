@@ -130,7 +130,7 @@ body-md description (`flex: 1`) → CTA.
 |---|---|---|---|---|---|
 | 1 | `Első lépés` | `5 gyakorlat derékfájásra` | `Ingyenes · PDF` | `Öt gyakorlat, amit ma el tudsz kezdeni otthon. Ha ez segít, onnan tovább tudunk építeni.` | `Button variant="secondary"` + `file-arrow-down`, `Kérem a PDF-et` → scrolls to `#hirlevel` |
 | 2 | `Ha egyedül dolgoznál` | `Online program` | `Bármikor kezdheted · otthonról végezheted` | `Felépített, hetekre bontott programok: videós gyakorlatok, sorrend és haladás. Nem kell időpontra várnod.` | `Button variant="onAccent"` + right arrow, `Programok megtekintése` → `/online-programok` |
-| 3 | `Ha kézre van szükséged` | `Személyes kezelés` | `20.000 Ft · 60 perc · Budapest, XII.` | `Állapotfelmérés és komplex kezelés a rendelőben. Akkor a legjobb választás, ha a panasz vizsgálatot igényel.` | `Button variant="outline"`, `Időpontot foglalok` → Salonic |
+| 3 | `Ha kézre van szükséged` | `Személyes kezelés` | `24.000 Ft · 60 perc · Budapest, XII.` | `Állapotfelmérés és komplex kezelés a rendelőben. Akkor a legjobb választás, ha a panasz vizsgálatot igényel.` | `Button variant="outline"`, `Időpontot foglalok` → Salonic |
 
 ### 4. Amit már most el tudsz kezdeni
 

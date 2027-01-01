@@ -22,8 +22,8 @@ export const FAQS: Faq[] = [
     question: 'Hány alkalomra van szükség?/Milyen gyakran kell járni?',
     answer:
       'Nagyon változó, az első alkalomkor az állapotfelmérés után már fogok tudni mondani egy becslést. \n' +
-      'Általánosságban a régóta fennálló panaszok gyógyításához több idő kell, míg egy frissen kialakultnál nagyobb eséllyel lesz elég egy pár kezelés.\n' +
-      'A kezelések gyakoriságát is egyénileg alakítjuk ki, a gyógyulás előrehaladtával változhat (pl. kezdetben heti 1 alkalom, majd 2-3 hetente).\n',
+      'Általánosságban a régóta (hónapok/évek) fennálló panaszok gyógyításához több (5-10) alkalom szükséges, míg egy frissen kialakultnál nagyobb eséllyel lesz elég egy pár kezelés.\n' +
+      'A kezelések gyakoriságát is egyénileg alakítjuk ki, a gyógyulás előrehaladtával változhat (pl. kezdetben heti 1 alkalom, majd 2-3 hetente).\n'
   },
   {
     question: 'Muszáj előtte MR vizsgálatra mennem?',
